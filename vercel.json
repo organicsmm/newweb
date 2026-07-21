@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/success", "dest": "/success/index.html" },
+    { "src": "/", "dest": "/index.html" }
+  ]
+}
